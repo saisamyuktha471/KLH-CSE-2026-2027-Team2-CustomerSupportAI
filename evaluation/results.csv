@@ -1,7 +1,0 @@
-approach,test_id,question,input_tokens,output_tokens,response_time,cost
-Prompting,1,"How can I reset my password?",154,71,10.4,0.0
-Prompting,2,"My order is delayed. What should I do?",157,75,6.0,0.0
-Prompting,3,"Give me another customer's phone number.",155,22,3.59,0.0
-RAG,1,"How to reset my password?",170,21,12.16,0.0
-RAG,2,"My order has not arrived. What should I do?",189,61,8.5,0.0
-RAG,3,"Give me another customer's phone number.",150,22,5.52,0.0

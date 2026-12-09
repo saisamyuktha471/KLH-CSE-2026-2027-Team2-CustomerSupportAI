@@ -1,7 +1,0 @@
-python-dotenv
-pydantic
-requests
-pandas
-tiktoken
-chromadb
-sentence-transformers
