@@ -28,5 +28,5 @@ Thumbs.db
 prompting/*
 !prompting/.gitkeep
 
-# Chroma database
-rag/chroma_db/
+# ChromaDB database
+src/rag/chroma_db/
