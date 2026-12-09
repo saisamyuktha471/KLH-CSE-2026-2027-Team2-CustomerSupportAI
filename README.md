@@ -7,10 +7,11 @@
 |------|-----------------    |------------|
 | 1    | K. Sai Samyuktha    | 2520030443 |
 | 2    | B. Harini           | 2520030384 |
+| 3    | R. Alekhya          | 2520030209 |
 
 ## Supervisor Details
 
-**Supervisor Name:** Dr. Anusha
+**Supervisor Name:** Dr. K. Anusha
 
 
 ## Abstract
