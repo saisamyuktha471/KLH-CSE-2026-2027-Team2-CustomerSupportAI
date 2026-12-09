@@ -1,0 +1,52 @@
+
+faq_id,category,question,answer
+1,Orders,How can I track my order?,You can track your order by logging into your account and selecting My Orders.
+2,Orders,How can I cancel my order?,You can cancel your order from My Orders if it has not been dispatched.
+3,Orders,Can I modify my order after placing it?,Order modifications are allowed only before the order is processed.
+4,Orders,Why have I not received an order confirmation?,Check your registered email and phone number. Also check your spam folder.
+5,Orders,Can I order multiple products together?,Yes you can add multiple products to your shopping cart and place one order.
+6,Orders,How can I check my order status?,Log into your account and open the My Orders section.
+7,Orders,My order shows delivered but I did not receive it. What should I do?,Check with family members or neighbours and contact customer support if the package is still missing.
+8,Orders,Can I change my delivery address after ordering?,Address changes are allowed only before the order is dispatched. Contact support for assistance.
+9,Orders,Can I reorder a previously purchased product?,Yes you can visit your order history and select the product to purchase again.
+10,Orders,Why was my order cancelled?,An order may be cancelled due to payment failure, product availability or a customer cancellation.
+11,Refunds,How can I request a refund?,Open My Orders, select the eligible order and follow the refund request process.
+12,Refunds,How long does a refund take?,For this demo company, approved refunds are processed within 5 to 7 business days.
+13,Refunds,My refund has not arrived. What should I do?,Check your refund status and contact customer support if the expected processing period has passed.
+14,Refunds,Can I get a refund for a damaged product?,Yes, eligible damaged products can be submitted for a refund or replacement.
+15,Refunds,Can I cancel a refund request?,Contact customer support to check whether your refund request can still be cancelled.
+16,Refunds,Where can I check my refund status?,You can check refund progress in the My Orders section.
+17,Refunds,Will I receive a full refund after cancellation?,Eligible cancellations receive a refund according to the applicable refund policy.
+18,Refunds,Can I get a refund if I received the wrong product?,You can request a return or refund for an incorrect product.
+19,Refunds,My refund shows completed but money is missing. What should I do?,Check with your bank or payment provider and contact customer support with your refund reference.
+20,Refunds,Can I request a refund without returning the product?,Refund eligibility depends on the product and the applicable return policy.
+21,Delivery,How many days does delivery take?,Standard delivery usually takes 3 to 5 business days in this demo company.
+22,Delivery,How can I track my delivery?,Open My Orders and select Track Order to view the latest delivery status.
+23,Delivery,Why is my delivery delayed?,Delivery may be delayed due to weather, transportation or operational issues.
+24,Delivery,Can I reschedule my delivery?,Contact customer support to check whether delivery rescheduling is available.
+25,Delivery,What happens if I am not available during delivery?,The delivery partner may attempt delivery again according to the delivery policy.
+26,Delivery,Can I change my delivery address?,Address changes may be possible before dispatch. Contact customer support for help.
+27,Delivery,What should I do if my package is damaged?,Take photographs of the damaged package and contact customer support.
+28,Delivery,Why is my tracking status not updating?,Tracking updates may take time. Contact support if there is no update for an extended period.
+29,Payments,Which payment methods are accepted?,Available payment methods may include UPI, debit cards, credit cards and cash on delivery.
+30,Payments,My payment failed but money was deducted. What should I do?,Check your bank statement and payment status. Contact support if the amount is not automatically reversed.
+31,Payments,Can I pay using UPI?,Yes, UPI can be used if it is available at checkout.
+32,Payments,Is cash on delivery available?,Cash on delivery is available only for eligible products and delivery locations.
+33,Payments,Can I change my payment method after placing an order?,Payment methods generally cannot be changed after order confirmation. Contact support for assistance.
+34,Payments,I was charged twice for one order. What should I do?,Check both transactions and contact customer support with your payment references.
+35,Payments,How can I download my payment receipt?,Open your order details and check whether the payment receipt is available.
+36,Payments,Is online payment secure?,Use the official checkout page and never share your OTP, PIN or password with anyone.
+37,Account,How can I create an account?,Select Register on the website and enter the required details.
+38,Account,I forgot my password. How can I reset it?,Select Forgot Password on the login page and follow the reset instructions.
+39,Account,How can I change my registered phone number?,Log into your account and check the Profile section for phone number update options.
+40,Account,How can I update my email address?,Visit your account profile and follow the email update process.
+41,Account,I am not receiving my OTP. What should I do?,Check your network connection and registered phone number. Request a new OTP after waiting.
+42,Account,Why is my account blocked?,An account may be restricted due to security checks or unusual activity. Contact customer support.
+43,Account,How can I delete my account?,Contact customer support to request account deletion.
+44,Account,How can I view my previous orders?,Log into your account and open the My Orders or Order History section.
+45,Account,What should I do if someone accesses my account?,Change your password immediately if possible and contact customer support.
+46,Support,How can I contact customer support?,Visit the Help or Contact Us section on the website.
+47,Support,Can I speak to a human support agent?,Yes, you can request human assistance for issues that need personal attention.
+48,Support,How can I register a complaint?,Contact customer support and provide the details of your complaint.
+49,Support,Can I get another customer's order information?,No, customer order information is private and cannot be shared with others.
+50,Support,What should I do if the chatbot cannot answer my question?,You can request escalation to a human customer support agent.
